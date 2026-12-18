@@ -1,0 +1,5 @@
+# Relay — Ponte GalaxyCut: a pairing/API relay between an AI chat and
+# the GalaxyCut app on the owner's computer. Not a public site;
+# nothing here should be crawled or indexed.
+User-agent: *
+Disallow: /
